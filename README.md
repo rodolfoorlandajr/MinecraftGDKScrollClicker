@@ -9,3 +9,5 @@ An AutoHotkey script for Minecraft Bedrock Edition (GDK). It sets up a scroll-cl
 - Launch your Minecraft for Windows. Press F6 to enable macro, and F8 to show or hide the UI (you can also customize that in the configuration/software).
 - Enjoy and try now to scroll click!
 
+# Screenshot of UI
+<img width="647" height="633" alt="image" src="https://github.com/user-attachments/assets/e4a9a2d2-142a-49b0-8f19-1505c7a132c7" />
