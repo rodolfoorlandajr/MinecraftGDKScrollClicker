@@ -8,7 +8,7 @@ An AutoHotkey script for Minecraft Bedrock Edition (GDK). It sets up a scroll-cl
 - First, download the [AutoHotkey](https://www.autohotkey.com/) v2.0.0 software.
 - Download latest release from the [AutoHotInterception](https://github.com/evilC/AutoHotInterception/releases/) and extract it.
 - Follow the instructions given in the AutoHotInterception by unblocking the DLLs.
-- Put the `MinecraftGDKScrollClicker.ahk` inside the AutoHotInterception folder where you installed beside the `Lib` folder.
+- Download the script and put the `MinecraftGDKScrollClicker.ahk` inside the AutoHotInterception folder where you installed beside the `Lib` folder.
 - Launch your Minecraft for Windows. Press F6 to enable macro, and F8 to show or hide the UI (you can also customize that in the configuration/software).
 - Enjoy and try now to scroll click!
 
