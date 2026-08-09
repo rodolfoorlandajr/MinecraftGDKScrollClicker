@@ -1,4 +1,7 @@
 # MinecraftGDKScrollClicker
+
+The recent Minecraft GDK update introduced GameInput, which prevents traditional macros like "Scroll Click" from simulating in-game inputs. To bypass this restriction, MinecraftGDKScrollClicker injects low-level mouse hardware inputs, allowing the macro to function seamlessly despite the update.
+
 An AutoHotkey script for Minecraft Bedrock Edition (GDK). It sets up a scroll-click macro using AutoHotkey and the AutoHotInterceptor library, mimicking low-level mouse hardware inputs to simulate ultra-fast left and right clicks.
 
 # How to Setup
